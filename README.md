@@ -1,5 +1,6 @@
-# cnot_gkp
-Simulation of a teleported Controlled-NOT gate between GKP (Gottesman-Kitaev-Preskill) qubits for a modular superconducting arquitecture (https://www.nature.com/articles/s41586-018-0470-y)
+# CNOT_GKP
+Large-scale simulations of a teleported controlled-NOT quantum gate between GKP
+(Gottesman-Kitaev-Preskill) qubits. Supervised by Prof. Shyam Shankar. (https://www.nature.com/articles/s41586-018-0470-y)
 
 Required software:<br />
 -Python3.7 (or greater)<br />
