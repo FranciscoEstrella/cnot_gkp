@@ -17,7 +17,7 @@ wlcg_fidelity_1_varying_parameter<br />
 wlcg_fidelity_2_varying_parameters<br />
 -workflow to compute fidelity of output states between teleported CNOT circuit and ideal CNOT circuit<br />
 -fidelity is based on inner products of weighted linear combination of gaussians (wlcg)<br />
--two parameter vary in the computation of fidelity (two-mode squeezing parameter, GKP epsilon)<br />
+-two parameters vary in the computation of fidelity (two-mode squeezing parameter, GKP epsilon)<br />
 
 
 number_distribution_fidelity_1_varying_parameter<br />
