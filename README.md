@@ -1,6 +1,4 @@
 # CNOT_GKP
-Large-scale simulations of a teleported controlled-NOT quantum gate between GKP
-(Gottesman-Kitaev-Preskill) qubits. Supervised by Prof. Shyam Shankar.
 
 Required software:<br />
 -Python3.7 (or greater)<br />
